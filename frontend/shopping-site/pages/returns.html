@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>退换货进度 · Aurora Shop</title>
+    <link rel="stylesheet" href="../assets/css/styles.css" />
+  </head>
+  <body data-page="returns">
+    <div data-shell="header"></div>
+
+    <main class="container">
+      <div class="page-head">
+        <h1>退换货进度</h1>
+        <p>查看退货、换尺码、补发配件的每一步处理进度；如有穿着痕迹争议可在线申诉。</p>
+      </div>
+
+      <section class="card pad">
+        <div class="tabs" data-role="return-tabs">
+          <button class="tab active" type="button" data-status="all">全部</button>
+          <button class="tab" type="button" data-status="processing">处理中</button>
+          <button class="tab" type="button" data-status="completed">已完成</button>
+          <button class="tab" type="button" data-status="wear_found">穿着痕迹</button>
+        </div>
+        <div data-role="returns-wrap"></div>
+      </section>
+
+      <section class="section">
+        <div class="title-row">
+          <h2>退换货规则（演示文案）</h2>
+          <div class="hint">了解退货、换码、补发配件的流程与时效</div>
+        </div>
+        <div class="card pad">
+          <div class="list">
+            <div class="item"><div><div style="font-weight:800;">退货退款</div><div class="desc">7 天无理由退货，审核通过后寄回商品，仓库质检通过即退款。</div></div><div class="tag"><span class="chip">退货</span></div></div>
+            <div class="item"><div><div style="font-weight:800;">换尺码</div><div class="desc">尺码不合适可申请换码，仓库收到退回商品后重新发出正确尺码。</div></div><div class="tag"><span class="chip">换码</span></div></div>
+            <div class="item"><div><div style="font-weight:800;">补发配件</div><div class="desc">缺少配件可在 30 天内申请补发，审核通过后直接寄出。</div></div><div class="tag"><span class="chip">配件</span></div></div>
+            <div class="item"><div><div style="font-weight:800;">穿着痕迹争议</div><div class="desc">仓库质检发现穿着痕迹时，会展示照片供确认；如有异议可申诉，仓库将重新核验。</div></div><div class="tag"><span class="chip">申诉</span></div></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div data-shell="footer"></div>
+    <script type="module" src="../assets/js/bootstrap.js"></script>
+  </body>
+</html>
