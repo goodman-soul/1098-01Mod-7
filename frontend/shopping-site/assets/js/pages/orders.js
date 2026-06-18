@@ -406,6 +406,16 @@ function openReturnModal(orderId) {
       return;
     }
 
+    if (type === "exchange" && !exchangeSize) {
+      toast("提示", "请填写目标尺码");
+      return;
+    }
+
+    if (type === "accessory" && !accessoryName) {
+      toast("提示", "请填写需要补发的配件名称");
+      return;
+    }
+
     const rec = createReturnRequest({ orderId: oid, type, reason, exchangeSize, accessoryName });
     removeReturnModal();
     toast("申请已提交", `退换单号：${rec.id}`);

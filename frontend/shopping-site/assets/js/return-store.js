@@ -75,6 +75,11 @@ export function saveReturns(list) {
 }
 
 export function createReturnRequest({ orderId, type, reason, exchangeSize, accessoryName }) {
+  if (!orderId) throw new Error("缺少订单号");
+  if (!reason?.trim()) throw new Error("请填写申请理由");
+  if (type === "exchange" && !exchangeSize?.trim()) throw new Error("请填写目标尺码");
+  if (type === "accessory" && !accessoryName?.trim()) throw new Error("请填写需要补发的配件名称");
+
   const returns = getReturns();
   const now = Date.now();
   const id = `R${now}`;
